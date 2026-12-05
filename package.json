@@ -1,0 +1,24 @@
+{
+  "name": "hospital-management-system",
+  "version": "1.0.0",
+  "description": "DBMS project: Hospital Management System (Express + PostgreSQL + React)",
+  "main": "server/server.js",
+  "scripts": {
+    "db:setup": "node server/setup-db.js",
+    "db:seed": "node server/seed.js",
+    "db:reset": "node server/setup-db.js && node server/seed.js",
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js",
+    "test": "node --test tests/api.test.js",
+    "build:frontend": "cd frontend && npm install && npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0"
+  }
+}
