@@ -1,7 +1,11 @@
 {
   "buildCommand": "cd frontend && npm install && npm run build",
   "outputDirectory": "frontend/dist",
-  "functions": { "api/index.js": { "includeFiles": "database/queries.sql" } },
+  "functions": {
+  "api/index.js": {
+    "includeFiles": "{server/**,database/queries.sql}"
+  }
+},
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/index.js" },
     { "source": "/((?!api/).*)", "destination": "/index.html" }
