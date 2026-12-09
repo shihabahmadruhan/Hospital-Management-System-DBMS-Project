@@ -1,0 +1,21 @@
+ok 1 - setup: find doctors and patients
+ok 2 - login fails with a wrong password and is logged
+ok 3 - unauthenticated and wrong-role calls are blocked
+ok 4 - booking gets token 1; same slot is rejected with 409
+ok 5 - second booking the same day gets token 2; a new date restarts at 1
+ok 6 - same patient cannot hold two appointments in the same time slot
+ok 7 - past dates and non-clinic times are rejected
+ok 8 - cancelled slot becomes free again; token numbers are not reused
+ok 9 - daily limit stops bookings (neurologist limit = 5)
+ok 10 - simultaneous bookings never produce duplicate tokens or slots
+ok 11 - reschedule moves the booking in one step
+ok 12 - patients cannot see or cancel other patients appointments
+ok 13 - doctor completes a visit: diagnosis saved and exactly one bill created
+ok 14 - payments: partial, then paid, then overpayment is refused
+ok 15 - beds: admit marks OCCUPIED, second admission to same bed or same patient is refused, discharge frees bed and bills
+ok 16 - database refuses bad data even if the API were bypassed
+ok 17 - audit log recorded logins, bookings, cancellations, admissions, discharges, bills and payments
+ok 18 - seven reports run for admin only
+# tests 18
+# pass 18
+# fail 0
