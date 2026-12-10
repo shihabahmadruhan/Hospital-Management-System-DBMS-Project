@@ -5,8 +5,7 @@ one doctor per slot, one patient per bed, bills calculated from stored fees, and
 
 Stack: **PostgreSQL** (schema, constraints, partial indexes, views, triggers) + **Node.js/Express** REST API + **React** (Vite) front end.
 
-App: https://hospital-management-system-dbms-project-git-main-badr-313.vercel.app/
-
+App: https://hospital-management-system-dbms-project-5f4282zar-badr-313.vercel.app/
 ## What is in this folder
 
 ```
